@@ -17,7 +17,7 @@ The design explores visual presentation, layout organization, typography and use
 ![Menu Page](MenuPage.png)
 
 ### 3. About Page
-![About Page](AbouPaget.png)
+![About Page](AbouPage.png)
 
 ### 4. Contact Page
 ![Contact Page](ContactPage.png)
