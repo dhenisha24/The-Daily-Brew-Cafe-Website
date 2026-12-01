@@ -8,6 +8,10 @@ The Daily Brew is a cafe website design concept focused on creating an attractiv
 
 The design explores visual presentation, layout organization, typography and user interface elements to reflect a modern cafe experience.
 
+## Design Preview
+
+![The Daily Brew Homepage](HomePage.png)
+
 ## 🛠️ Tools Used
 
 - Figma
