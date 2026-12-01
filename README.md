@@ -14,13 +14,13 @@ The design explores visual presentation, layout organization, typography and use
 ![Home Page](HomePage.png)
 
 ### 2. Menu Page
-![Menu Page](Menu.png)
+![Menu Page](MenuPage.png)
 
 ### 3. About Page
-![About Page](About.png)
+![About Page](AbouPaget.png)
 
 ### 4. Contact Page
-![Contact Page](Contact.png)
+![Contact Page](ContactPage.png)
 
 ## 🛠️ Tools Used
 
